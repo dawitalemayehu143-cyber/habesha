@@ -1,0 +1,7 @@
+{
+  "name": "Motor Rewind Master (የሞተር ሪዋይንዲንግ ረዳት)",
+  "description": "An expert assistant for electrical engineers and technicians for induction motor rewinding calculations, formulas, and step-by-step guides in Amharic.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
